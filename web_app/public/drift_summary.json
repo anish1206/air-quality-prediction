@@ -1,40 +1,9 @@
 {
-  "updated_at": "2026-12-08T11:43:02.962700+05:30",
-  "latest_mae": 9.92,
-  "latest_rmse": 14.52,
-  "latest_bias": -1.44,
+  "updated_at": "2026-12-09T09:22:46.632438+05:30",
+  "latest_mae": 9.44,
+  "latest_rmse": 13.77,
+  "latest_bias": 1.06,
   "history_30d": [
-    {
-      "date": "2026-11-08",
-      "timestamp": "2026-11-08T18:30:00+05:30",
-      "overall_mae": 16.28,
-      "overall_rmse": 24.75,
-      "overall_bias": -11.94,
-      "psi": {
-        "source_pm25_t": 0.8401
-      },
-      "city_mae": {
-        "DEL": 10.91,
-        "AGR": 44.69,
-        "KNP": 49.04,
-        "LKO": 49.58,
-        "VAR": 31.08,
-        "PAT": 23.87,
-        "KOL": 11.87,
-        "PUN": 2.48,
-        "NSK": 3.88,
-        "CSN": 8.26,
-        "NAG": 21.33,
-        "BHO": 7.74,
-        "IND": 7.03,
-        "AHM": 4.39,
-        "BOM": 10.8,
-        "HYD": 4.85,
-        "BLR": 4.93,
-        "MAA": 5.99,
-        "JAI": 6.62
-      }
-    },
     {
       "date": "2026-11-09",
       "timestamp": "2026-11-09T18:30:00+05:30",
@@ -855,95 +824,124 @@
         "MAA": 4.69,
         "JAI": 13.82
       }
+    },
+    {
+      "date": "2026-12-09",
+      "timestamp": "2026-12-09T09:22:46.088446+05:30",
+      "overall_mae": 9.44,
+      "overall_rmse": 13.77,
+      "overall_bias": 1.06,
+      "psi": {
+        "source_pm25_t": 1.5441
+      },
+      "city_mae": {
+        "DEL": 22.26,
+        "AGR": 14.52,
+        "LKO": 15.23,
+        "VAR": 12.51,
+        "PUN": 7.19,
+        "NSK": 8.39,
+        "CSN": 5.67,
+        "NAG": 6.4,
+        "BHO": 4.64,
+        "IND": 5.21,
+        "BOM": 12.55,
+        "SUR": 10.06,
+        "HYD": 7.45,
+        "BLR": 4.08,
+        "MAA": 6.59,
+        "JAI": 13.55,
+        "AHM": 8.72
+      }
     }
   ],
   "psi_metrics": {
-    "source_pm25_t": 0.8394
+    "source_pm25_t": 1.5441
   },
   "city_performance": {
     "DEL": {
-      "avg_mae": 17.34,
-      "current_bias": -2.77
+      "avg_mae": 17.84,
+      "current_bias": -6.17
     },
     "AGR": {
-      "avg_mae": 23.78,
-      "current_bias": 6.88
+      "avg_mae": 22.47,
+      "current_bias": 3.38
     },
     "KNP": {
-      "avg_mae": 22.9,
+      "avg_mae": 21.71,
       "current_bias": 5.26
     },
     "LKO": {
-      "avg_mae": 25.14,
-      "current_bias": -1.52
+      "avg_mae": 23.77,
+      "current_bias": -1.07
     },
     "VAR": {
-      "avg_mae": 23.08,
-      "current_bias": -0.38
+      "avg_mae": 22.31,
+      "current_bias": 1.5
     },
     "PAT": {
-      "avg_mae": 26.65,
+      "avg_mae": 26.77,
       "current_bias": -4.96
     },
     "KOL": {
-      "avg_mae": 24.32,
+      "avg_mae": 24.97,
       "current_bias": 2.42
     },
     "PUN": {
-      "avg_mae": 7.37,
-      "current_bias": -0.83
+      "avg_mae": 7.56,
+      "current_bias": -1.79
     },
     "NSK": {
-      "avg_mae": 6.09,
-      "current_bias": -0.04
+      "avg_mae": 6.26,
+      "current_bias": 1.15
     },
     "CSN": {
-      "avg_mae": 6.31,
-      "current_bias": -0.31
+      "avg_mae": 6.21,
+      "current_bias": 0.71
     },
     "NAG": {
-      "avg_mae": 9.04,
-      "current_bias": 0.85
+      "avg_mae": 8.47,
+      "current_bias": 0.48
     },
     "BHO": {
-      "avg_mae": 6.27,
-      "current_bias": -0.64
+      "avg_mae": 6.15,
+      "current_bias": -0.88
     },
     "IND": {
-      "avg_mae": 6.27,
-      "current_bias": -0.11
+      "avg_mae": 6.2,
+      "current_bias": 0.52
     },
     "AHM": {
-      "avg_mae": 7.01,
-      "current_bias": -0.79
+      "avg_mae": 7.19,
+      "current_bias": 0.58
     },
     "BOM": {
-      "avg_mae": 9.9,
-      "current_bias": -1.91
+      "avg_mae": 9.97,
+      "current_bias": -0.63
     },
     "HYD": {
-      "avg_mae": 5.81,
-      "current_bias": -2.68
+      "avg_mae": 5.91,
+      "current_bias": -2.29
     },
     "BLR": {
-      "avg_mae": 4.76,
-      "current_bias": -0.1
+      "avg_mae": 4.73,
+      "current_bias": 0.11
     },
     "MAA": {
-      "avg_mae": 5.61,
-      "current_bias": 0.13
+      "avg_mae": 5.63,
+      "current_bias": 0.76
     },
     "JAI": {
-      "avg_mae": 11.6,
-      "current_bias": 2.44
+      "avg_mae": 11.86,
+      "current_bias": 2.01
     },
     "SUR": {
-      "avg_mae": 7.99,
-      "current_bias": -1.5
+      "avg_mae": 8.09,
+      "current_bias": -0.85
     }
   },
   "calibration_status": {
-    "updated_at": "2026-12-08T11:43:02.945361+05:30",
+    "updated_at": "2026-12-09T09:22:46.620913+05:30",
     "alpha": 0.15,
     "max_clamp": 25.0
   }
