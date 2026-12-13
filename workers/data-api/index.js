@@ -13,9 +13,9 @@
 // Allowed origins — add your custom domain here once it is configured
 const ALLOWED_ORIGINS = [
   'https://naicews.pages.dev',
+  'https://air-quality-prediction.pages.dev',
   'http://localhost:5173',
   'http://localhost:4173',
-  'https://air-quality-prediction.pages.dev/'
 ];
 
 const CORS_HEADERS = (origin) => ({
