@@ -8,6 +8,6 @@ export default defineConfig({
     tailwindcss(),
   ],
   optimizeDeps: {
-    exclude: ['maplibre-gl']
-  }
+    exclude: ['maplibre-gl'],
+  },
 })
