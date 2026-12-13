@@ -3,3 +3,6 @@
 
 /assets/*.js
   Content-Type: application/javascript
+
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-eval' blob:; worker-src blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https://*.cartocdn.com https://*.openstreetmap.org https://*.maptiler.com; connect-src 'self' https://*.cartocdn.com https://*.workers.dev https://api.open-meteo.com https://air-quality-api.open-meteo.com https://*.tiles.mapbox.com https://*.basemaps.cartocdn.com; frame-ancestors 'none';
