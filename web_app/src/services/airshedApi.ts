@@ -94,8 +94,10 @@ const normalizeNode = (raw: RawCityNode): CityNodeStatus => {
   };
 };
 
+const DATA_BASE_URL = (import.meta.env.VITE_DATA_BASE_URL as string | undefined)?.replace(/\/$/, '') ?? '';
+
 export const fetchAirshedPayload = async (): Promise<AirshedNetworkPayload> => {
-  const res = await fetch('/airshed_data.json');
+  const res = await fetch(`${DATA_BASE_URL}/airshed_data.json`);
   if (!res.ok) throw new Error('Failed to load airshed intelligence dataset');
   const raw = (await res.json()) as RawPayload;
   return {

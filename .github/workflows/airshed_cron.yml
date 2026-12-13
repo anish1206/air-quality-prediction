@@ -1,13 +1,9 @@
-name: NAICEWS Daily Airshed Pipeline
+name: NAICEWS Automated 6-Hour Airshed Pipeline
 
 on:
   schedule:
     - cron: '30 18 * * *'   # 18:30 UTC = 00:00 IST — run at IST midnight daily
   workflow_dispatch:        # Manual trigger button in GitHub UI
-
-# Grant the workflow token write access to push commits back to the repo
-permissions:
-  contents: write
 
 jobs:
   run-airshed-pipeline:
@@ -16,8 +12,6 @@ jobs:
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
-        with:
-          token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Set up Python 3.10
         uses: actions/setup-python@v5
@@ -42,11 +36,9 @@ jobs:
       - name: Run Smoke Tests
         run: pytest tests/ -v --tb=short
 
-      - name: Commit and Push Updated Payload & Calibration
-        run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add web_app/public/airshed_data.json web_app/public/drift_summary.json data/models/calibration_layer.json data/drift/
-          git diff --cached --quiet && echo "No changes to commit." && exit 0
-          git commit -m "chore: auto-update airshed intelligence & calibration payload [skip ci]"
-          git push
+      - name: Publish Payloads to Cloudflare Workers KV
+        env:
+          CF_ACCOUNT_ID:      ${{ secrets.CF_ACCOUNT_ID }}
+          CF_API_TOKEN:       ${{ secrets.CF_API_TOKEN }}
+          CF_KV_NAMESPACE_ID: ${{ secrets.CF_KV_NAMESPACE_ID }}
+        run: python scripts/publish_to_kv.py

@@ -19,3 +19,11 @@ __pycache__/
 *.pth
 .idea/
 web_app/dist/
+
+# Env files — keep .env.example, ignore real values
+web_app/.env.local
+web_app/.env
+
+# Data payloads — now live in Cloudflare R2, not the repo
+web_app/public/airshed_data.json
+web_app/public/drift_summary.json

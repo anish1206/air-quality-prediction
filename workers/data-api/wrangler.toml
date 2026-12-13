@@ -1,0 +1,24 @@
+# Cloudflare Worker — NAICEWS Data API
+# Docs: https://developers.cloudflare.com/workers/wrangler/configuration/
+
+name            = "naicews-data-api"
+main            = "index.js"
+compatibility_date = "2024-09-23"
+
+# ── KV Namespace binding ──────────────────────────────────────────────────────
+# After running `wrangler kv namespace create NAICEWS_DATA` you will get a
+# namespace ID. Paste it below.
+#
+# To create:
+#   npx wrangler kv namespace create NAICEWS_DATA
+#
+# The binding name (NAICEWS_DATA) must match env.NAICEWS_DATA in index.js.
+
+[[kv_namespaces]]
+binding  = "NAICEWS_DATA"
+id       = "39d2215712a24ffc9739bf8823513e06"
+
+# ── Routes ────────────────────────────────────────────────────────────────────
+# The worker is reachable at:
+#   https://naicews-data-api.<your-subdomain>.workers.dev
+# No custom route needed unless you want a custom domain.

@@ -1,0 +1,7 @@
+# This file is intentionally minimal.
+# The Worker config lives at workers/data-api/wrangler.toml.
+# The Pages site is configured directly in the Cloudflare Pages dashboard:
+#   Build command      : npm run build
+#   Build output dir   : web_app/dist
+#   Root directory     : web_app
+#   Environment var    : VITE_DATA_BASE_URL = https://naicews-data-api.<subdomain>.workers.dev
