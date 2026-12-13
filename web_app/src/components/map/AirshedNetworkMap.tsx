@@ -291,6 +291,13 @@ export default function AirshedNetworkMap() {
         instance.addControl(new maplibregl.AttributionControl({ compact: true }), 'bottom-left');
 
         instance.on('load', () => {
+            // Force correct dimensions after layout settles
+            instance.resize();
+
+            // Stay correct on any future window resize
+            const ro = new ResizeObserver(() => instance.resize());
+            if (mapContainer.current) ro.observe(mapContainer.current);
+
             instance.addSource('envelopes', { type: 'geojson', data: emptyFC() });
             instance.addSource('edges', { type: 'geojson', data: emptyFC() });
             instance.addSource('edge-badges', { type: 'geojson', data: emptyFC() });
