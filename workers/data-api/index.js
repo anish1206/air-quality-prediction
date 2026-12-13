@@ -10,16 +10,17 @@
  *   GET /health              — liveness probe (returns last write timestamps)
  */
 
-// Allowed origins — add your custom domain here once it is configured
-const ALLOWED_ORIGINS = [
-  'https://naicews.pages.dev',
-  'https://air-quality-prediction.pages.dev',
-  'http://localhost:5173',
-  'http://localhost:4173',
-];
+const isAllowedOrigin = (origin) => {
+  if (!origin) return false;
+  // Allow all Cloudflare Pages preview + production deployments and local dev
+  if (origin.endsWith('.pages.dev')) return true;
+  if (origin === 'http://localhost:5173') return true;
+  if (origin === 'http://localhost:4173') return true;
+  return false;
+};
 
 const CORS_HEADERS = (origin) => ({
-  'Access-Control-Allow-Origin': ALLOWED_ORIGINS.includes(origin) ? origin : ALLOWED_ORIGINS[0],
+  'Access-Control-Allow-Origin': isAllowedOrigin(origin) ? origin : 'null',
   'Access-Control-Allow-Methods': 'GET, OPTIONS',
   'Access-Control-Allow-Headers': 'Content-Type',
   'Access-Control-Max-Age': '86400',
