@@ -619,9 +619,9 @@ export default function AirshedNetworkMap() {
     }, [payload, step, setCityId]);
 
     return (
-        <div className="absolute inset-0 w-full h-full" style={{ position: 'relative' }}>
+        <div style={{ position: 'relative', width: '100%', height: '100%' }} className="absolute inset-0 w-full h-full">
             {/* MapLibre canvas */}
-            <div ref={mapContainer} className="absolute inset-0 w-full h-full" />
+            <div ref={mapContainer} style={{ position: 'absolute', inset: 0, width: '100%', height: '100%' }} />
 
             {/* Wind particle canvas overlay — toggleable via layerVisibility.plumes */}
             {mapReady && map.current && step && (

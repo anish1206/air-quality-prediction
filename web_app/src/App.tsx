@@ -38,7 +38,7 @@ export default function App() {
   }, [payload]);
 
   return (
-    <div className="relative w-screen h-screen overflow-hidden bg-[#0a0a0a] font-sans select-none">
+    <div style={{ position: 'relative', width: '100vw', height: '100vh', overflow: 'hidden' }} className="relative w-screen h-screen overflow-hidden bg-[#0a0a0a] font-sans select-none">
       <AirshedNetworkMap />
 
       <header className="absolute top-4 left-4 z-10 flex items-center gap-3 bg-[#000000] border border-[#2a2a2a] rounded-[20px] shadow-[0_8px_32px_rgba(0,0,0,0.6)] px-5 py-3">
